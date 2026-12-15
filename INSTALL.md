@@ -34,3 +34,8 @@ When installing, preserve existing project instructions and any local skill cust
 
 The `evals/` directory is optional. It contains a small calibration set and `check_fixtures.py` for checking the scanner's signals; it is not part of the runtime review.
 
+## code-optimization-review
+
+1. Copy the `code-optimization-review/` directory into your project's `.agents/skills/code-optimization-review/` directory. No companion skill, generated index or extra dependency is required.
+2. Specify a scope. For example, “Use code-optimization-review to check the importer for unnecessary conversions” or “Review this PR for obsolete callers and redundant state.” Without Git history, provide a patch or two versions for comparison, or ask for a review of the current source.
+3. The agent reports findings in chat by default. For large reviews, you can choose whether to use subagents when available. Ask separately for edits or a written report if needed.
